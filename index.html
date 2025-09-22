@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShinobiX</title>
+    <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/all.css">
+  <link>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+
+<!-- أيقونات  -->
+<div class="icon-bar d-flex flex-column align-items-center justify-content-center">
+  <a href="#" class="icon facebook"><i class="fab fa-facebook-f"></i></a>
+  <a href="#" class="icon twitter"><i class="fab fa-twitter"></i></a>
+  <a href="#" class="icon instagram"><i class="fab fa-instagram"></i></a>
+  <a href="#" class="icon discord"><i class="fab fa-discord"></i></a>
+  <a href="#" class="icon youtube"><i class="fab fa-youtube"></i></a>
+</div>
+
+<main>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid logo">
+    <!-- Logo + Title -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/logo2.jpg" alt="logo" class="me-2 rounded-circle">
+      <span class="fw-bold">ShinobiX</span>
+    </a>
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+     <ul class="navbar-nav mx-auto">
+  <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+  <li class="nav-item"><a class="nav-link" href="#">ABOUT US</a></li>
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">MANGA GENRES</a>
+    <ul class="dropdown-menu">
+      <li><a class="dropdown-item" href="#">Shonen</a></li>
+      <li><a class="dropdown-item" href="#">Shojo</a></li>
+      <li><a class="dropdown-item" href="#">Action</a></li>
+      <li><a class="dropdown-item" href="#">Adventure</a></li>
+      <li><a class="dropdown-item" href="#">Drama</a></li>
+      <li><a class="dropdown-item" href="#">Sports</a></li>
+    </ul>
+  </li>
+  <li class="nav-item"><a class="nav-link" href="#">CONTACT US</a></li>
+</ul>
+
+    
+      <form class="d-flex ms-3">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+      <button class="btn btn-outline-primary ms-3" data-bs-toggle="modal" data-bs-target="#loginModal">Log in</button>
+    </div>
+  </div>
+</nav>
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      
+      <!-- Header -->
+      <div class="modal-header">
+        <h4 class="modal-title fst-italic">Login</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <form id="loginForm">
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter email">
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter password">
+          </div>
+          <div class="mb-3 form-check">
+             <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Log in</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+</main>
+
+
+
+
+<section>
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/na.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-md-block">
+        <h5>Naruto</h5>
+        <p>Naruto Uzumaki is a young ninja full of spirit.He aims to become Hokage while holding the Nine-Tails.</p>
+        <button class="btn btn-primary">read now</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/db.jpg" class="d-block w-100" alt="..." >
+      <div class="carousel-caption d-md-block">
+        <h5>Dragon Ball</h5>
+        <p>Goku trains hard while searching for Dragon Balls.He fights strong enemies to protect Earth and friends.</p>
+        <button class="btn btn-primary">read now</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/one.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-md-block">
+        <h5>One Piece</h5>
+        <p>A boy named Luffy dreams of becoming Pirate King.He sails the seas seeking the legendary treasure One Piece.</p>
+        <button class="btn btn-primary">read now</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <i class="fas fa-angle-double-left fs-3 text-primary"></i>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <i class="fas fa-angle-double-right fs-3 text-primary"></i>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</section>
+
+
+
+
+
+<section>
+<div class="p-2 mb-3 text-start hero-section">
+  <div class="container-fluid py-5 wel">
+    <h1 class="display-5 fw-bold ">Welcome</h1>
+    <p class="col-md-8 fs-5 text-light">
+     Discover the World of Anime & Manga
+      ShinobiX brings you epic adventures and unforgettable stories.Explore reviews, top recommendations, and hidden gems loved by fans.Join ShinobiX, where anime passion truly comes alive.
+    </p>
+    <button class="btn btn-primary btn-lg" type="button">Learn More</button>
+  </div>
+</div>
+</section>
+
+
+
+
+<section>
+<!-- Section Title -->
+<div class="text-center my-5 py-4 bg-brown text-white rounded most">
+  <h2 class="fw-bold">Best and Most Popular Animes</h2>
+</div>
+
+<!-- Accordion -->
+<div class="accordion" id="accordionExample">
+  <!-- Item 1 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Attack on Titann
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+      "Humanity fights for survival behind enormous walls, facing terrifying giants known as Titans, in a story full of mystery and intense battles."
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 2 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Fullmetal Alchemist: Brotherhood
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        "Two brothers use alchemy to try to restore what they lost, embarking on a journey filled with danger, magic, and moral dilemmas."
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 3 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Demon Slayer (Kimetsu no Yaiba)
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Tanjiro becomes a demon slayer to save his sister and defeat powerful demons, in a beautifully animated world of action and emotion."
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+
+
+
+<section>
+<div class="container-fluid px-0 my-5">
+  <div class="bg-brown-light text-white py-5 text-center">
+    <h2 class="fw-bold fst-italic">
+      Missing Animes
+    </h2>
+  </div>
+
+  <div class="bg-brown-dark text-white py-4">
+    <h3 class="px-3">
+     Tell us any anime you couldn’t <span class="text-primary">Find here</span>
+    </h3>
+
+    <!-- Copy Button -->
+    <button class="btn btn-primary my-2 ms-3" id="copyBtn">sent</button>
+
+    <!-- Textarea -->
+    <div class="mb-3 px-3">
+      <label for="translateBox" class="form-label fw-bold text-white">Write Here:</label>
+      <textarea class="form-control w-100" id="translateBox" rows="8">Sample text ...</textarea>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="copyModal" tabindex="-1" aria-labelledby="copyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="copyModalLabel">Success</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Text copied successfully!Thanks 🎉
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+
+
+
+
+<section>
+<div class="container-fluid px-0 my-5">
+  
+  <div class="bg-brown-light text-white py-5 text-center">
+    
+    <h2 class="fw-bold fst-italic">
+      Complaints / Issues
+    </h2>
+  </div>
+
+  <div class="bg-brown-dark text-white py-4">
+    <h3 class="px-3">
+      Report any issues or send us <span class="text-primary">your feedback</span>
+    </h3>
+
+    <!-- Copy Button -->
+     <button class="btn btn-primary my-2 ms-3" id="copyBtn1">sent</button>
+
+    <!-- Textarea -->
+    <div class="mb-3 px-3">
+      <label for="translateBox" class="form-label fw-bold text-white">Write Here:</label>
+      <textarea class="form-control w-100" id="translateBox" rows="8">Sample text...</textarea>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="copyModal" tabindex="-1" aria-labelledby="copyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="copyModalLabel">Success</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Text copied successfully!Thanks 🎉
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+
+
+
+
+
+<section>
+<div class="container-fluid px-0 my-5">
+  
+  <div class="bg-brown-light text-white py-5 text-center">
+    
+    <h2 class="fw-bold fst-italic">
+     Good Words / Suggestions
+    </h2>
+  </div>
+
+  
+  <div class="bg-brown-dark text-white py-4">
+    <h3 class="px-3">
+     Share your thoughts or suggestions to <span class="text-primary">improve our site</span>
+    </h3>
+
+    <!-- Copy Button -->
+    <button class="btn btn-primary my-2 ms-3" id="copyBtn2">sent</button>
+
+    <!-- Textarea -->
+    <div class="mb-3 px-3">
+      <label for="translateBox" class="form-label fw-bold text-white">Write Here:</label>
+      <textarea class="form-control w-100" id="translateBox" rows="8">Sample text...</textarea>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="copyModal" tabindex="-1" aria-labelledby="copyModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="copyModalLabel">Success</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Text copied successfully!Thanks 🎉
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid bb">
+
+</div>
+</section>
+
+
+
+
+<section>
+<div class="container-fluid my-5 px-0">
+ <div class="bg-brown-light text-white py-5 text-center">
+    <h2 class="fw-bold fst-italic">
+      Mangas
+    </h2>
+  </div>
+  <div class="row justify-content-center g-4 pt-5">
+
+    <!-- الكارد الأول -->
+    <div class="col-sm-6 col-md-4 col-lg-3 cardh">
+      <div class="card shadow-sm text-center card-work">
+        <img src="images/dn.jpg" class="card-img-top custom-img" alt="Meals">
+        <div class="card-body">
+          <h5 class="fst-italic">Death Note</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+            A mind-bending battle between Light and L, where justice and power collide.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- الكارد الثاني -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 cardh">
+      <div class="card shadow-sm text-center card-work">
+        <img src="images/fa.jpg" class="card-img-top custom-img" alt="Friedes">
+        <div class="card-body">
+          <h5 class="fst-italic">Fullmetal Alchemist: Brotherhood</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+           Two brothers seek the Philosopher’s Stone after a forbidden alchemy ritual goes wrong.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- الكارد الثالث -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 cardh">
+      <div class="card shadow-sm text-center card-work">
+        <img src="images/tg.jpg" class="card-img-top custom-img" alt="Shawerma">
+        <div class="card-body">
+          <h5 class="fst-italic">Tokyo Ghoul</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+            A dark tale of Kaneki’s struggle between his human side and his ghoul identity.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+  <div class="row justify-content-center g-4">
+
+    <!-- الكارد الأول -->
+    <div class="col-sm-6 col-md-4 col-lg-3 cardh">
+      <div class="card shadow-sm text-center card-work">
+        <img src="images/hh.jpg" class="card-img-top custom-img" alt="Meals">
+        <div class="card-body">
+          <h5 class="fst-italic">Hunter x Hunter</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+            Gon sets out on a thrilling adventure to find his father and become a Hunter.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- الكارد الثاني -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 cardh">
+      <div class="card shadow-sm text-center card-work">
+        <img src="images/bl.jpg" class="card-img-top custom-img" alt="Friedes">
+        <div class="card-body">
+          <h5 class="fst-italic">Bleach</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+            Ichigo Kurosaki gains the powers of a Soul Reaper and battles evil spirits.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- الكارد الثالث -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 ">
+      <div class="card shadow-sm text-center card-work ">
+        <img src="images/bc.jpg" class="card-img-top custom-img" alt="Shawerma">
+        <div class="card-body">
+          <h5 class="fst-italic">Black Clover</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+            Asta, born without magic, strives to become the Wizard King against all odds.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container my-5">
+  <div class="row g-4 justify-content-center">
+
+    <!-- الكارد الأول -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+      <div class="card shadow-sm text-center card-work ">
+        <img src="images/ft.jpg" class="card-img-top custom-img" alt="Pizza">
+        <div class="card-body">
+          <h5 class="fst-italic">Fairy Tail</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+            A guild of wizards led by Natsu embarks on magical adventures filled with friendship and battles.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- الكارد الثاني -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-4 ">
+      <div class="card shadow-sm text-center card-work">
+        <img src="images/so.jpg" class="card-img-top custom-img" alt="Burger">
+        <div class="card-body">
+          <h5 class="fst-italic">Sword Art Online</h5>
+          <button class="btn btn-primary mb-2">SHOW</button>
+          <p class="card-text">
+           Players trapped in a virtual MMORPG must fight for survival, where death in the game means death .
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</section>
+
+
+
+<section class=" py-5 bg--subtle">
+        <div class="text-center py-4 unique-header-bg mb-5 thanks">
+            <h2 class="text-white fw-bold">.. Thanks For ..</h2>
+        </div>
+        <div class="row justify-content-center g-4">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 thanks-card1">
+            <div class="over">
+             <div class="top">
+               <p>all thanks and appreciation</p>
+               <h3>April 25, 2022</h3>
+             </div><!-- contant t -->
+             <div class="bottom">
+              <img src="images/pp.jpg" class="rounded-pill" alt="...">
+              <p>Eng Omar Emad</p>
+               <h2>Developer</h2>
+             </div><!-- contant b -->
+             </div><!-- overlay -->
+          </div><!-- card -->
+ 
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 thanks-card2">
+            <div class="over">
+             <div class="top">
+               <p>all thanks and appreciation</p>
+               <h3>March 17, 2023</h3>
+             </div><!-- contant t -->
+             <div class="bottom">
+              <img src="images/pg.jpg" class="rounded-pill" alt="...">
+                <p>Eng Joud Ahmad</p>
+               <h2>Designer</h2>
+             </div><!-- contant b -->
+             </div><!-- overlay -->
+          </div><!-- card -->
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 thanks-card3">
+            <div class="over">
+             <div class="top">
+               <p>all thanks and appreciation</p>
+               <h3>May 10, 2024</h3>
+             </div><!-- contant t -->
+             <div class="bottom">
+               <img src="images/ppp.jpg" class="rounded-pill" alt="...">
+               <p>Eng Mohamed Kareem</p>
+               <h2>Content Manager</h2>
+             </div><!-- contant b -->
+             </div><!-- overlay -->
+          </div><!-- card -->
+
+          
+        </div><!-- parent -->
+    </section>
+
+<section class="news-section">
+  <div class="container">
+
+    <!-- Title -->
+    <h2 class="text-center news-title">Manga News</h2>
+
+    <!-- Card 1 -->
+    <div class="card news-card mb-5">
+      <div class="row g-0">
+        <div class="col-lg-8 col-md-12 p-4 bg-white text-start">
+          <h4 class="fw-bold fst-italic mb-1">Jujutsu Kaisen</h4>
+          <p class="text-muted small mb-2 news-namber">May 18, 2025</p>
+          <div class="underline mb-3"></div>
+          <p class="text-muted mb-3 ">
+            Yuji Itadori is thrown into the dark world of curses after swallowing a deadly talisman.
+            A thrilling mix of action, friendship, and supernatural battles.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-dark btn-sm">🎙 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 26 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play episode</button>
+          </div>
+        </div>
+
+       
+        <div class="col-lg-4 col-md-12 news-image right-slant" style="background-image: url('images/jk.jpg');"></div>
+      </div>
+    </div>
+
+    <!-- Card 2  -->
+    <div class="card news-card mb-5">
+      <div class="row g-0">
+       
+        <div class="col-lg-4 col-md-12 news-image left-slant" style="background-image: url('images/cm.jpg');"></div>
+
+        <div class="col-lg-8 col-md-12 p-4 bg-white text-start">
+          <h4 class="fw-bold fst-italic mb-1">Chainsaw Man</h4>
+          <p class="text-muted small mb-2 news-namber">June 1, 2025</p>
+          <div class="underline mb-3"></div>
+          <p class="text-muted mb-3 pp">
+           Denji, a poor young man, fuses with his pet devil to become Chainsaw Man.
+            A chaotic story of survival, ambition, and what it means to live freely.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-dark btn-sm">🎙 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 24 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play episode</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+   <div class="container">
+
+    <!-- Card 1 -->
+    <div class="card news-card mb-5">
+      <div class="row g-0">
+        <div class="col-lg-8 col-md-12 p-4 bg-white text-start">
+          <h4 class="fw-bold fst-italic mb-1">Solo Leveling</h4>
+          <p class="text-muted small mb-2 news-namber">June 15, 2025</p>
+          <div class="underline mb-3 pp"></div>
+          <p class="text-muted mb-3">
+           Sung Jinwoo, the weakest hunter, gains the power to level up without limits.
+            Follow his rise from the bottom to becoming the strongest of all. 
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-dark btn-sm">🎙 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 33 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play episode</button>
+          </div>
+        </div>
+
+       
+        <div class="col-lg-4 col-md-12 news-image right-slant" style="background-image: url('images/sl.jpg');"></div>
+      </div>
+    </div>
+
+    <!-- Card 2  -->
+    <div class="card news-card mb-5">
+      <div class="row g-0">
+        
+        <div class="col-lg-4 col-md-12 news-image left-slant" style="background-image: url('images/bll.jpg');"></div>
+
+        <div class="col-lg-8 col-md-12 p-4 bg-white text-start">
+          <h4 class="fw-bold fst-italic mb-1">Blue Lock</h4>
+          <p class="text-muted small mb-2 news-namber">July 1, 2025</p>
+          <div class="underline mb-3"></div>
+          <p class="text-muted mb-3 pp">
+           Japan creates a ruthless program to find the ultimate striker for their soccer team.
+          A story of rivalry, ambition, and chasing glory at any cost.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-dark btn-sm">🎙 Podcast</button>
+            <button class="btn btn-dark btn-sm">⏱ 20 mins</button>
+            <button class="btn btn-dark btn-sm">▶ Play episode</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<section class="subscribe-section py-5">
+  <div class="container">
+    <div class="row justify-content-center g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="subscribe-card d-flex flex-column justify-content-between text-center p-4 bg-dark">
+          <h6 class="fw-bold text-dark">Subscribe Now</h6>
+          <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+            <i class="fab fa-whatsapp icon1"></i>
+          </div>
+          <a href="#" class="link">Go To Link</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="subscribe-card d-flex flex-column justify-content-between text-center p-4 bg-dark">
+          <h6 class="fw-bold text-dark">Subscribe Now</h6>
+          <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+            <i class="fab fa-instagram icon1"></i>
+          </div>
+          <a href="#" class="link">Go To Link</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="subscribe-card d-flex flex-column justify-content-between text-center p-4 bg-dark">
+          <h6 class="fw-bold text-dark">Subscribe Now</h6>
+          <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+            <i class="fab fa-linkedin icon1"></i>
+          </div>
+          <a href="#" class="link">Go To Link</a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="subscribe-card d-flex flex-column justify-content-between text-center p-4 bg-dark">
+          <h6 class="fw-bold text-dark">Subscribe Now</h6>
+          <div class="flex-grow-1 d-flex align-items-center justify-content-center">
+            <i class="fab fa-twitter icon1"></i>
+          </div>
+          <a href="#" class="link">Go To Link</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer bg-dark text-light pt-5 pb-3">
+  <div class="container ff">
+
+    <!-- TOP: logos + titles -->
+    <div class="row text-center text-md-start align-items-center">
+      <div class="col-md-4 mb-3">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start foimg">
+          <img src="images/logo2.jpg" alt="Logo1" width="60" class="me-2">
+          <h5 class="fw-bold fst-italic mb-0">Good Company</h5>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="d-flex align-items-center justify-content-center foimg">
+          <img src="images/logo2.jpg" alt="Logo2" width="60" class="me-2">
+          <h5 class="fw-bold fst-italic mb-0">Important Links</h5>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-end foimg">
+          <img src="images/logo2.jpg" alt="Logo3" width="60" class="me-2">
+          <h5 class="fw-bold fst-italic mb-0">Vision</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- Divider line -->
+    <hr class="border-light mb-2">
+
+    <!-- BOTTOM: details -->
+    <div class="row text-center text-md-start pt-0 mt-0">
+
+      <div class="col-md-4 mb-3">
+        <p class="mb-1"><strong>Tel:</strong> 000-000-000</p>
+        <p class="mb-1"><strong>Address:</strong> EGYPT</p>
+        <p class="mb-0"><strong>Fax:</strong> 000-000-000</p>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <ul class="list-unstyled mb-0">
+          <li><a href="#" class="text-primary text-decoration-none">Visit Us</a></li>
+          <li><a href="#" class="text-primary text-decoration-none">Take A Look</a></li>
+          <li><a href="#" class="text-primary text-decoration-none">Discord</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <ul class="list-unstyled mb-0">
+          <li><a href="#" class="text-light text-decoration-none">Services For All</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Provide Best Services</a></li>
+          <li><a href="#" class="text-light text-decoration-none">The anime world never ends</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="text-center border-top pt-3 mt-3 small text-primary">
+      © 2025 FoodExpress. All Rights Reserved. Designed By <span class="fw-bold">MANEM EMAD</span>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
